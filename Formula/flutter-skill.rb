@@ -1,19 +1,19 @@
 class FlutterSkill < Formula
   desc "MCP Server for Flutter app automation - AI Agent control for Flutter apps"
   homepage "https://github.com/ai-dashboad/flutter-skill"
-  version "0.9.37"
+  version "0.9.39"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/ai-dashboad/flutter-skill/releases/download/v0.9.37/flutter-skill-macos-arm64"
-      sha256 "feb4b681ee8c137af1cda68124451a31006f28f5ae9008e273ecd5b8876add52"
+      url "https://github.com/ai-dashboad/flutter-skill/releases/download/v0.9.39/flutter-skill-macos-arm64"
+      sha256 "15a135264caa226fdfff7e176b322c2136e43a6877567cd3309b5063a3c16875"
     end
   end
 
   on_linux do
-    url "https://github.com/ai-dashboad/flutter-skill/releases/download/v0.9.37/flutter-skill-linux-x64"
-    sha256 "452b98986827e4c8e036991a724be32af5add2ad810a883c3b419f375ba8d177"
+    url "https://github.com/ai-dashboad/flutter-skill/releases/download/v0.9.39/flutter-skill-linux-x64"
+    sha256 "3099c24e6fefc7832084bbc846a475b05d711d0b1c6651a95049eb6c7dfd0043"
   end
 
   def install
